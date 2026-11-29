@@ -392,8 +392,6 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://hidden.torrentonline.cc:42069/announce
 
-udp://open.tracker.cl:1337/announce
-
 udp://open.tracker.ink:6969/announce
 
 udp://opentor.org:2710/announce
@@ -410,8 +408,6 @@ udp://su-data.com:6969/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
-udp://tr3.ysagin.top:2715/announce
-
 udp://tracker.alt.cx:6969/announce
 
 udp://tracker.bunk.im:6969/announce
@@ -424,11 +420,11 @@ udp://tracker.flatuslifir.is:6969/announce
 
 udp://tracker.skyts.net:6969/announce
 
+udp://tracker.theoks.net:6969/announce
+
 udp://tracker.torrent.eu.org:451/announce
 
 udp://tracker.transfur.org:6969/announce
-
-udp://tracker.tryhackx.org:6969/announce
 
 udp://tracker.willy.pro:6969/announce
 
@@ -443,6 +439,4 @@ udp://tracker4.itzmx.com:2710/announce
 udp://v2.iperson.xyz:6969/announce
 
 wss://tracker.openwebtorrent.com:443/announce
-
-https://tr.abir.ga:443/announce
 
