@@ -348,8 +348,6 @@ http://retracker01-msk-virt.corbina.net:80/announce
 
 http://torrentsmd.com:8080/announce
 
-http://tracker.internetwarriors.net:1337/announce
-
 http://tracker.xn--djrq4gl4hvoi.top:80/announce
 
 http://tracker1.itzmx.com:8080/announce
@@ -367,6 +365,8 @@ https://tr.abiir.top:443/announce
 https://tr.burnabyhighstar.com:443/announce
 
 https://tracker.augrains.com:443/announce
+
+https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
 
@@ -391,8 +391,6 @@ udp://announce.augrains.com:6969/announce
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://hidden.torrentonline.cc:42069/announce
-
-udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
 udp://open.tracker.ink:6969/announce
 
@@ -422,9 +420,9 @@ udp://tracker.filemail.com:6969/announce
 
 udp://tracker.skyts.net:6969/announce
 
-udp://tracker.theoks.net:6969/announce
-
 udp://tracker.transfur.org:6969/announce
+
+udp://tracker.tryhackx.org:6969/announce
 
 udp://tracker.willy.pro:6969/announce
 
@@ -438,7 +436,9 @@ udp://tracker4.itzmx.com:2710/announce
 
 udp://v2.iperson.xyz:6969/announce
 
-udp://whybother.torrentonline.cc:42069/announce
-
 wss://tracker.openwebtorrent.com:443/announce
+
+http://tracker.internetwarriors.net:1337/announce
+
+udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
