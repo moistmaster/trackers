@@ -370,6 +370,8 @@ http://nyaa.tracker.wf:7777/announce
 
 http://retracker01-msk-virt.corbina.net:80/announce
 
+http://static.nyap2p.com:8080/announce
+
 http://torrentsmd.com:8080/announce
 
 http://tracker.internetwarriors.net:1337/announce
@@ -386,6 +388,8 @@ https://1337.abcvg.info:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.burnabyhighstar.com:443/announce
 
 https://tracker.augrains.com:443/announce
@@ -401,6 +405,8 @@ https://tracker.vectahosting.eu:443/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker1.520.jp:443/announce
+
+https://tycho.sytes.net:443/announce
 
 udp://52.58.128.163:6969/announce
 
@@ -434,8 +440,6 @@ udp://su-data.com:6969/announce
 
 udp://torrent.tracker.durukanbal.com:6969/announce
 
-udp://tr3.ysagin.top:2715/announce
-
 udp://tracker.alt.cx:6969/announce
 
 udp://tracker.bunk.im:6969/announce
@@ -444,13 +448,11 @@ udp://tracker.cyberia.is:6969/announce
 
 udp://tracker.dler.com:6969/announce
 
-udp://tracker.flatuslifir.is:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.skyts.net:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.transfur.org:6969/announce
 
