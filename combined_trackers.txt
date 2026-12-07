@@ -376,8 +376,6 @@ http://static.nyap2p.com:8080/announce
 
 http://torrentsmd.com:8080/announce
 
-http://tracker.bittor.pw:1337/announce
-
 http://tracker.internetwarriors.net:1337/announce
 
 http://tracker1.itzmx.com:8080/announce
@@ -423,6 +421,8 @@ udp://announce.augrains.com:6969/announce
 udp://discover.curiousfacts.blog:6969/announce
 
 udp://exodus.desync.com:6969/announce
+
+udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv6.govt.hu:6969/announce
 
