@@ -412,6 +412,8 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga:443/announce
 
+https://tracker.enitin.xyz:443/announce
+
 https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
@@ -450,19 +452,17 @@ udp://su-data.com:6969/announce
 
 udp://t1.torrentstream.org:2710/announce
 
-udp://tr.btube3.com:2010/announce
-
 udp://tracker.cyberia.is:6969/announce
 
 udp://tracker.dler.com:6969/announce
 
 udp://tracker.fastpeer.top:6969/announce
 
-udp://tracker.iperson.xyz:6969/announce
-
 udp://tracker.openface.co:6969/announce
 
 udp://tracker.skyts.net:6969/announce
+
+udp://tracker.swarm.vrma.dev:6969/announce
 
 udp://tracker.transfur.org:6969/announce
 
@@ -477,8 +477,4 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 
 wss://tracker.openwebtorrent.com:443/announce
-
-https://tracker.augrains.com:443/announce
-
-udp://announce.augrains.com:6969/announce
 
